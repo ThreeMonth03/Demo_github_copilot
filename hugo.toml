@@ -1,0 +1,24 @@
+baseURL = 'https://hugo.threemonth03.com/'
+languageCode = 'en-us'
+title = 'Hugo Demo Site'
+enableRobotsTXT = true
+paginate = 10
+
+[params]
+description = 'A clean Hugo static site deployed as a test subdomain.'
+author = 'ThreeMonth03'
+
+[[menu.main]]
+name = 'Home'
+pageRef = '/'
+weight = 1
+
+[[menu.main]]
+name = 'About'
+pageRef = '/about'
+weight = 2
+
+[[menu.main]]
+name = 'Blog'
+pageRef = '/posts'
+weight = 3

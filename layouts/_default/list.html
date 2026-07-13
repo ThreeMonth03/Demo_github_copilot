@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="hero">
+  <h1>{{ .Title }}</h1>
+  {{ with .Content }}<div>{{ . }}</div>{{ end }}
+</div>
+
+<div class="post-list">
+  {{ range .Pages.ByDate.Reverse }}
+  <article class="card">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p class="meta">{{ .Date.Format "January 2, 2006" }}</p>
+    <p>{{ .Summary }}</p>
+  </article>
+  {{ end }}
+</div>
+{{ end }}
